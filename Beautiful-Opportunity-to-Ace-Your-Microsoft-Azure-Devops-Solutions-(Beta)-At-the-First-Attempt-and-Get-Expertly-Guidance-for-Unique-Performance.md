@@ -28,6 +28,6 @@ It is said that learning isn't sufficient, you should actualize it. An online pr
 
 Easy to Download PDF Microsoft AZ-400 Guide
 
-It has been ensured that understudies don't confront any trouble while downloading Microsoft [Microsoft Z-400 dumps PDF](https://www.realexamdumps.com/microsoft/az-400-practice-test.html). You can get this PDF record in your entrance with few ticks as coordinated at Realexamdumps.com. You pay in all respects sensibly moderate cost for this short investigation direct and can pay by picking the most reasonable installment strategy for you. You can check the given site for any further subtleties or contact at info@realexamdumps.com.
+It has been ensured that understudies don't confront any trouble while downloading Microsoft [Microsoft AZ-400 dumps PDF](https://www.realexamdumps.com/microsoft/az-400-practice-test.html). You can get this PDF record in your entrance with few ticks as coordinated at Realexamdumps.com. You pay in all respects sensibly moderate cost for this short investigation direct and can pay by picking the most reasonable installment strategy for you. You can check the given site for any further subtleties or contact at info@realexamdumps.com.
 For more info:
 https://www.realexamdumps.com/microsoft/az-400-practice-test.html
